@@ -1,0 +1,79 @@
+body{
+    margin: 0 auto;
+    width: 1000px;
+}
+
+.boxarea-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+
+    background-color: deeppink;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    width: 500px;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    height: 50vh;
+    border-radius: 30px;
+    padding-left: 10px ;
+
+}
+
+
+.boxarea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    padding: 5px 5px;
+
+    background-color: white;
+}
+
+.calc-main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;   /* allows multiple rows */
+    gap: 10px;
+    background-color: deeppink;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    height: 50vh;
+    width: 500px;
+    border-radius: 30px;
+}
+
+.calc-display{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: 500px;
+    height: 60px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.calc-row {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    flex-basis: 125px;
+}
+
+.calc-btn {
+    width: 30px;
+    height: 30px;
+    border: 3px solid white;
+    background-color: bisque;
+
+    padding: 5px;
+    border-radius: 5px;
+}
